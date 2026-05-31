@@ -1,0 +1,122 @@
+DOI,bib_id,model,Epochs,features,clasifier,tasks,valid,acc,sen,spe,f1s,AUC,pre,rec,Year,n_participants,clf_freq,clf_group
+10.1016/j.jneumeth.2024.110057,AzekerM2024_a,deep_learning,,CNN-based,CNN,HCvsMCI,k-fold,100,NA,NA,100,NA,100,100,2024,20,17,Deep Learning
+10.1007/s11571-023-10010-y,SaidA2024,deep_learning,,"eriodogram, welch, and multitaper",LSTM,HCvsMCI,k-fold,98.97,98.34,99.67,99.02,NA,99.7,NA,2024,34,3,Deep Learning
+10.1186/s12938-025-01361-0,CaoJ2025,deep_learning,,"graph features, PLI (Phase Lag Index), PLV (Phase-Locked Value)",GCN,HCvsMCIvsAD,k-fold,77.8,NA,73.43,70.4,NA,NA,74.64,2025,57,3,Deep Learning
+10.1016/j.heliyon.2023.e14858,XiaW2023,deep_learning,,FFT,CNN,HCvsMCIvsAD,k-fold,97.1,97.08,98.14,NA,97.54,NA,NA,2023,100,17,Deep Learning
+10.1016/j.bspc.2022.104349,LiX2023,deep_learning,,"IAAFT, SampleEn and BiLSTM.",LSTM,HCvsMCI,k-fold,97.2,96.61,97.67,NA,NA,NA,NA,2023,20,3,Deep Learning
+10.1016/j.cmpb.2024.108123,ZhouH2024,deep_learning,,hybrid CNN?BiGRU model,CNN,HCvsMCI,k-fold,99.95,99.92,99.97,NA,NA,NA,NA,2024,27,17,Deep Learning
+10.1088/1741-2552/ac05d8,HugginsCJ2021,deep_learning,,"Continuous Wavelet Transform (CWT), AlexNet CNN",CNN,HCvsMCIvsAD,k-fold,98.9,NA,NA,NA,NA,NA,NA,2021,141,17,Deep Learning
+10.1016/j.knosys.2022.108815,AlviAM2022,deep_learning,,LSTM as a feature extractor,GRU,HCvsMCI,k-fold,95.51,97.52,96.5,95.69,96.48,NA,NA,2022,27,2,Deep Learning
+10.1016/j.dajour.2023.100336,PuriDV2023,traditional_ml,,time?frequency optimized biorthogonal wavelet filter banks (TFOBWFBs),SVM,HCvsAD,10-fold,98.9,NA,NA,NA,NA,NA,NA,2023,231,35,Classical ML
+10.1016/j.dajour.2023.100336,PuriDV2023,traditional_ml,,time?frequency optimized biorthogonal wavelet filter banks (TFOBWFBs),SVM,HCvsMCIvsAD,10-fold,96.5,96.22,99.15,96.23,NA,92.64,NA,2023,231,35,Classical ML
+10.1007/s11571-024-10198-7,PuriDV2025,traditional_ml,,optimized biorthogonal wavelet filter bank (OTFL-THFB); Hjorth Parameters (HP); Higuchi?s Fractal Dimension (HFD),SVM,HCvsAD,10-fold,98.91,NA,NA,NA,NA,NA,NA,2025,231,35,Classical ML
+10.1007/s11571-024-10198-7,PuriDV2025,traditional_ml,,optimized biorthogonal wavelet filter bank (OTFL-THFB); Hjorth Parameters (HP); Higuchi?s Fractal Dimension (HFD),SVM,HCvsMCIvsAD,10-fold,98.65,NA,NA,NA,NA,NA,NA,2025,231,35,Classical ML
+10.3390/diagnostics13030477,SadeghZadehSA2023,traditional_ml,10s,power spectrum density (PSD) and temporal data,SVM,HCvsMCI,,97.22,NA,NA,NA,NA,NA,NA,2023,168,35,Classical ML
+10.3390/diagnostics13030477,SadeghZadehSA2023,traditional_ml,10s,power spectrum density (PSD) and temporal data,SVM,MCIvsAD,,72.08,NA,NA,NA,NA,NA,NA,2023,168,35,Classical ML
+10.3389/fnins.2025.1638922,CansizB2025,deep_learning,,Common Spatial Pattern (CSP);  Covariance Matrix; Tunable Q-Factor Wavelet Transform,Transformer,HCvsMCIvsAD,,93.14,NA,NA,93.94,NA,NA,NA,2025,35,4,Deep Learning
+10.1109/tnsre.2024.3379891,ChenS2024,deep_learning,,Multimodal (EEG + Eye Tracking + Behavioral) with ERPNet + DANN,ANN,HCvsMCI,,88.81,NA,NA,NA,NA,NA,NA,2024,69,3,Deep Learning
+10.3390/act10070152,HsiaoYT2021_a,traditional_ml,,new EEG feature: Kernel Eigen-Relative Power (KERP),SVM,HCvsMCI,LOPO,90.2,87.5,92.59,NA,NA,NA,NA,2021,51,35,Classical ML
+10.1007/s40815-021-01186-8,HsiaoYT2021_b,traditional_ml,,Sample Entropy (SampEn) and Katz?s Fractal Dimension (KFD),SVM,HCvsMCI,LOPO,90.19,87.5,92.6,NA,NA,NA,NA,2021,51,35,Classical ML
+10.3389/fnagi.2022.865558,GengD2022,deep_learning,,sleep-specific EEG features; Spectral features; Complexity features,GRU,HCvsMCI,,93.46,93.33,93.6,93.56,NA,NA,NA,2022,40,2,Deep Learning
+10.3389/fncom.2021.700467,TrinhTT2021,traditional_ml,,Task-induced intra-subject spectral power variability,SVM,HCvsMCI,LOPO,80.39,NA,NA,NA,NA,NA,NA,2021,74,35,Classical ML
+10.3389/fncom.2021.700467,TrinhTT2021,traditional_ml,,Task-induced intra-subject spectral power variability,SVM,HCvsAD,LOPO,78,NA,NA,NA,NA,NA,NA,2021,74,35,Classical ML
+10.3389/fncom.2021.700467,TrinhTT2021,traditional_ml,,Task-induced intra-subject spectral power variability,SVM,MCIvsAD,LOPO,78,NA,NA,NA,NA,NA,NA,2021,74,35,Classical ML
+10.1109/tnsre.2019.2911970,KhatunS2019,traditional_ml,,590 ERP features (time-domain + spectral features); 1 channel,SVM,HCvsMCI,LOPO,87.9,84.8,95,85,NA,NA,NA,2019,23,35,Classical ML
+10.3390/bios15050289,LiuYH2025,traditional_ml,,"relative power, spectral coherence, and filter-bank phase lag index (FB-PLI)",LR,HCvsMCIvsAD,LOPO,93.06,NA,NA,NA,NA,NA,NA,2025,72,6,Statistical
+10.3390/bios15050289,LiuYH2025,traditional_ml,,"relative power, spectral coherence, and filter-bank phase lag index (FB-PLI)",LR,HCvsMCI,LOPO,98.04,NA,NA,NA,NA,NA,NA,2025,72,6,Statistical
+10.3390/bios15050289,LiuYH2025,traditional_ml,,"relative power, spectral coherence, and filter-bank phase lag index (FB-PLI)",LR,MCIvsAD,LOPO,97.78,NA,NA,NA,NA,NA,NA,2025,72,6,Statistical
+10.3390/bios15050289,LiuYH2025,traditional_ml,,"relative power, spectral coherence, and filter-bank phase lag index (FB-PLI)",LR,HCvsAD,LOPO,97.92,NA,NA,NA,NA,NA,NA,2025,72,6,Statistical
+10.2147/ndt.s486452,SimfukweC2024,traditional_ml,,resting-state EEG (eyes-open and eyes-closed); relative power spectral density (PSD),RF,HCvsMCIvsAD,,89,88,94,NA,96,NA,NA,2024,890,8,Classical ML
+10.2147/ndt.s486452,SimfukweC2024,traditional_ml,,resting-state EEG (eyes-open and eyes-closed); relative power spectral density (PSD),RF,HCvsMCI,,92,99,83,NA,96,NA,NA,2024,890,8,Classical ML
+10.2147/ndt.s486452,SimfukweC2024,traditional_ml,,resting-state EEG (eyes-open and eyes-closed); relative power spectral density (PSD),RF,MCIvsAD,,90,99,73,NA,92,NA,NA,2024,890,8,Classical ML
+10.2147/ndt.s486452,SimfukweC2024,traditional_ml,,resting-state EEG (eyes-open and eyes-closed); relative power spectral density (PSD),RF,HCvsAD,,95,96,94,NA,99,NA,NA,2024,890,8,Classical ML
+10.1016/j.bspc.2023.105462,AljalalM2024_b,traditional_ml,,"variational mode decomposition (VMD), and entropy measures were extracted from each variational mode function (VMF)",KNN,HCvsMCI,,99.51,99.6,99.43,99.48,NA,NA,NA,2024,61,6,Classical ML
+10.1038/s41598-024-63180-y,AljalalM2024_a,traditional_ml,,"VMD or DWT, and multiple feature types (entropy, band power, fractal dimension, Teager energy, etc.)",SVM,HCvsMCI,LOPO,95.83,90.91,100,95.24,NA,100,NA,2024,27,35,Classical ML
+10.1186/s12938-025-01369-6,AslanU2025,traditional_ml,,nonlinear EEG dynamics (Poincare + entropy),SVM,HCvsAD,5-fold,98.7,98,99.5,NA,NA,NA,NA,2025,35,35,Classical ML
+10.1186/s12938-025-01369-6,AslanU2025,traditional_ml,,nonlinear EEG dynamics (Poincare + entropy),SVM,MCIvsAD,5-fold,98,97.1,98.5,NA,NA,NA,NA,2025,35,35,Classical ML
+10.1186/s12938-025-01369-6,AslanU2025,traditional_ml,,nonlinear EEG dynamics (Poincare + entropy),SVM,HCvsMCI,5-fold,94.5,93.8,97.1,NA,NA,NA,NA,2025,35,35,Classical ML
+10.1186/s12938-025-01369-6,AslanU2025,traditional_ml,,nonlinear EEG dynamics (Poincare + entropy),SVM,HCvsMCIvsAD,5-fold,97.8,98.6,98.2,NA,NA,NA,NA,2025,35,35,Classical ML
+10.1186/s12911-018-0613-y,FisconG2018,traditional_ml,,"Fast Fourier Transform (FFT), Discrete Wavelet Transform (DWT)",DT,HCvsMCI,10-fold,92,NA,NA,NA,NA,NA,NA,2018,109,8,Classical ML
+10.1186/s12911-018-0613-y,FisconG2018,traditional_ml,,"Fast Fourier Transform (FFT), Discrete Wavelet Transform (DWT)",DT,HCvsAD,10-fold,83,NA,NA,NA,NA,NA,NA,2018,109,8,Classical ML
+10.1186/s12911-018-0613-y,FisconG2018,traditional_ml,,"Fast Fourier Transform (FFT), Discrete Wavelet Transform (DWT)",DT,MCIvsAD,10-fold,79,NA,NA,NA,NA,NA,NA,2018,109,8,Classical ML
+10.3389/fnagi.2024.1470836,GeY2024,traditional_ml,2s,"EEG spectral, nonlinear, and functional connectivity features",KNN,SMCIvsPMCI,10-fold,99.96,99.98,99.95,99.96,99.97,NA,NA,2024,107,6,Classical ML
+10.1109/tnsre.2020.3014951,FDuan2020,deep_learning,,"EEG network topology, Connectivity, ResNet-18",CNN,HCvsMCI,,98.33,NA,NA,NA,NA,NA,NA,2020,94,17,Deep Learning
+10.1109/tnsre.2020.3014951,FDuan2020,deep_learning,,"EEG network topology, Connectivity, ResNet-18",CNN,HCvsAD,,100,NA,NA,NA,NA,NA,NA,2020,94,17,Deep Learning
+10.1016/j.jneumeth.2024.110216,AzekerM2024_b,traditional_ml,,"spectral neuromarkers (peak amplitudes, peak frequencies) and synchrony measures (wPLI).",LightGBM,HCvsMCI,,99,NA,NA,99,99.4,99,99,2024,20,1,Classical ML
+10.1109/tetci.2024.3353610,SiulyS2024,deep_learning,,,LSTM,HCvsAD1vsAD2,,97,96.91,98.41,97.1,NA,97.33,NA,2024,86,3,Deep Learning
+10.3389/fnagi.2023.1195424,ChuKT2023,traditional_ml,,"the windowed FFT, HHT, and HHSA were applied to compute the power spectrum",GentleBoost,HCvsMCI,10-fold,81,82,80,NA,NA,NA,NA,2023,205,1,Classical ML
+10.1016/j.jneumeth.2019.04.013,AmezquitaSanchezJP2019,traditional_ml,,box-count fractal dimension (BD) and Hurst exponent (HE)?combined with a MUSIC-EWT decomposition,EPNN,MCIvsAD,,90.3,92.1,87.9,NA,NA,NA,NA,2019,74,1,Deep Learning
+10.3390/brainsci13050770,ZhangJ2023,deep_learning,,converts EEG signals into visibility graphs (VGs) and extracts graph-theoretic features,ANN,HCvsAD,,100,NA,NA,NA,100,100,100,2023,41,3,Deep Learning
+10.3390/brainsci13050770,ZhangJ2023,deep_learning,,converts EEG signals into visibility graphs (VGs) and extracts graph-theoretic features,ANN,HCvsMCI,,92.5,NA,NA,NA,99,99,88,2023,41,3,Deep Learning
+10.1109/tnsre.2020.3007860,SharmaN2020,traditional_ml,,"EEG features with cognitive task performance (FTT, CPT); introduced Iterative Filtering (IF)",KNN,HCvsMCIvsAD,10-fold,91.85,NA,NA,NA,NA,NA,NA,2020,47,6,Classical ML
+10.1109/tnsre.2023.3347032,MNATawhid2024,deep_learning,3s,,CNN,HCvsMCI,10-fold ,99.03,NA,NA,NA,99,NA,NA,2024,136,17,Deep Learning
+10.1038/s41598-025-00292-z,NayanaBR2025,deep_learning,,,CNN,HCvsMCIvsAD,,87.61,NA,NA,NA,NA,NA,NA,2025,68,17,Deep Learning
+10.1016/j.nicl.2014.12.005,McBrideJC2015,traditional_ml,,PCA-reduced causality features,SVM,HCvsMCIvsAD,,97.9,NA,NA,NA,NA,NA,NA,2015,48,35,Classical ML
+10.1016/j.irbm.2018.11.007,SharmaN2019,traditional_ml,,"EEG features (PSD, entropy, fractal dimension, spectral metrics) with cognitive task biomarkers (FTT and CPT)",SVM,HCvsMCI,,89.8,NA,NA,NA,NA,NA,NA,2019,44,35,Classical ML
+10.1016/j.irbm.2018.11.007,SharmaN2019,traditional_ml,,"EEG features (PSD, entropy, fractal dimension, spectral metrics) with cognitive task biomarkers (FTT and CPT)",SVM,MCIvsAD,,88,NA,NA,NA,NA,NA,NA,2019,44,35,Classical ML
+10.1109/iembs.2008.4649350,AkrofiK2008,traditional_ml,,,k-means,HCvsAD,,93.54,NA,NA,NA,NA,NA,NA,2008,56,4,Statistical
+10.1109/iembs.2008.4649350,AkrofiK2008,traditional_ml,,,k-means,HCvsMCI,,79.06,NA,NA,NA,NA,NA,NA,2008,56,4,Statistical
+10.1109/iembs.2008.4649350,AkrofiK2008,traditional_ml,,,k-means,MCIvsAD,,87.5,NA,NA,NA,NA,NA,NA,2008,56,4,Statistical
+10.1109/iembs.2008.4649350,AkrofiK2008,traditional_ml,,,k-means,HCvsMCIvsAD,,83.99,NA,NA,NA,NA,NA,NA,2008,56,4,Statistical
+10.1109/access.2024.3496079,KimD2024_a,traditional_ml,,power and connectivity ratios reflecting dorsal/ventral stream changes,SVM,HCvsMCI,,95.69,92.28,95.58,NA,NA,NA,NA,2024,49,35,Classical ML
+10.3389/fnagi.2023.1294139,RutkowskiTM2023,traditional_ml,,topological data analysis (TDA) to extract connectivity-based features and combined them with UMAP clustering,RF,HCvsMCI,LOO-CV,93.86,NA,NA,94,92,94,94,2023,23,8,Classical ML
+10.1109/tnsre.2025.3616523,RiazF2025,deep_learning,,"temporal?spectral CNN?with wavelet, spectral-grouping, and canonical-correlation feature branches",CNN,HCvsMCI,10-fold ,96.56,NA,NA,94.95,NA,93.73,96.23,2025,35,17,Deep Learning
+10.1260/2040-2295.6.1.55,McBrideJ2015,traditional_ml,,transfer entropy measures of scalp EEG,SVM,HCvsMCIvsAD,LOO-CV,93.8,NA,NA,NA,NA,NA,NA,2015,48,35,Classical ML
+10.1260/2040-2295.6.1.55,McBrideJ2015,traditional_ml,,transfer entropy measures of scalp EEG,SVM,HCvsAD,LOO-CV,93.8,NA,NA,NA,NA,NA,NA,2015,48,35,Classical ML
+10.1260/2040-2295.6.1.55,McBrideJ2015,traditional_ml,,transfer entropy measures of scalp EEG,SVM,HCvsMCI,LOO-CV,93.6,NA,NA,NA,NA,NA,NA,2015,48,35,Classical ML
+10.1260/2040-2295.6.1.55,McBrideJ2015,traditional_ml,,transfer entropy measures of scalp EEG,SVM,MCIvsAD,LOO-CV,90.9,NA,NA,NA,NA,NA,NA,2015,48,35,Classical ML
+10.1016/j.ajp.2025.104632,WangC2025,deep_learning,,ERP-EEG features and traditional Chinese medicine (TCM) constitution data,GCN,HCvsMCIvsAD,10-fold,72.67,NA,NA,NA,NA,NA,NA,2025,90,3,Deep Learning
+10.1155/2021/5511922,AminiM2021,deep_learning,,time-dependent power spectrum descriptors from EEG,CNN,HCvsMCIvsAD,,82.3,NA,NA,NA,NA,NA,NA,2021,192,17,Deep Learning
+10.1016/j.jneumeth.2021.109334,LiX2021,traditional_ml,,a phase synchronization index (PSI) undirected network and a directed transfer function (DTF) directed network,SVM,HCvsMCI,10-fold,86.6,NA,NA,NA,82.95,NA,NA,2021,49,35,Classical ML
+10.1016/j.neucom.2018.09.071,IeracitanoC2019,deep_learning,,2D PSD-image representations of 19-channel EEG signals,CNN,HCvsMCIvsAD,,83.3,NA,NA,81.17,NA,79.51,82.91,2019,189,17,Deep Learning
+10.1016/j.neucom.2018.09.071,IeracitanoC2019,deep_learning,,2D PSD-image representations of 19-channel EEG signals,CNN,HCvsAD,,92.95,NA,NA,93.11,NA,91.02,95.3,2019,189,17,Deep Learning
+10.1016/j.neucom.2018.09.071,IeracitanoC2019,deep_learning,,2D PSD-image representations of 19-channel EEG signals,CNN,HCvsMCI,,91.88,NA,NA,91.91,NA,91.53,92.31,2019,189,17,Deep Learning
+10.1016/j.neucom.2018.09.071,IeracitanoC2019,deep_learning,,2D PSD-image representations of 19-channel EEG signals,CNN,MCIvsAD,,84.62,NA,NA,84.68,NA,84.32,85.04,2019,189,17,Deep Learning
+10.1038/s41598-024-77876-8,KhosraviM2024,deep_learning,,"spatial?temporal EEG features, hybrid CNN-BiLSTM",Bi-LSTM,HCvsMCIvsAD,k-fold,96.52,NA,NA,NA,NA,NA,NA,2024,225,5,Deep Learning
+10.1038/s41598-024-77876-8,KhosraviM2024,deep_learning,,"spatial?temporal EEG features, hybrid CNN-BiLSTM",Bi-LSTM,HCvsAD,k-fold,100,NA,NA,NA,NA,NA,NA,2024,225,5,Deep Learning
+10.1038/s41598-024-77876-8,KhosraviM2024,deep_learning,,"spatial?temporal EEG features, hybrid CNN-BiLSTM",Bi-LSTM,HCvsMCI,k-fold,100,NA,NA,NA,NA,NA,NA,2024,225,5,Deep Learning
+10.1038/s41598-024-77876-8,KhosraviM2024,deep_learning,,"spatial?temporal EEG features, hybrid CNN-BiLSTM",Bi-LSTM,MCIvsAD,k-fold,100,NA,NA,NA,NA,NA,NA,2024,225,5,Deep Learning
+10.1109/tnsre.2024.3374651,AdebisiAT2024,deep_learning,,"Phase Lag Index connectivity and complex network metrics (rich-club coefficient, transitivity, assortativity)",GCN,HCvsMCIvsAD,,95.07,NA,NA,92,NA,NA,NA,2024,40,3,Deep Learning
+10.3390/s24113543,KimD2024_b,traditional_ml,,behavioral and neurological features ?EEG screening,SVM,HCvsMCI,,98.38,96.54,100,NA,99.73,NA,NA,2024,52,35,Classical ML
+10.1016/j.bspc.2021.103000,SuR2021,traditional_ml,,multiscale fuzzy entropy (FuzzyEn) and functional connectivity (PLV),ELM,HCvsMCI,,83.34,80.4,80.1,NA,NA,NA,NA,2021,49,1,Classical ML
+10.1109/jbhi.2023.3235391,KhosroazadS2023,traditional_ml,,non-EEG sleep signal derived from movement?respiration,FFNN,HCvsMCI,LOO-CV,88,86.75,89.25,NA,NA,NA,NA,2023,40,1,Deep Learning
+10.3390/electronics12214432,EcheverriOcampoI2023,traditional_ml,,Using EEG-based functional connectivity,DT,HCvsMCI,5-fold ,99.92,NA,NA,NA,NA,99.7,99.97,2023,30,8,Classical ML
+10.1038/s41598-022-10322-9,KimJG2022,traditional_ml,,resting-state EEG graph-theory metrics,Naïve Bayes,HCvsMCI,,82.5,NA,NA,89,74.1,84.2,94.4,2022,197,2,Statistical
+10.1007/s11571-024-10153-6,KacharePH2024,deep_learning,,STEADYNet: raw multichannel spatiotemporal EEG (no hand-crafted features),CNN,HCvsMCIvsAD,,97.59,94.11,95.52,97.54,98.24,NA,NA,2024,231,17,Deep Learning
+10.3389/fnhum.2020.00048,ChenY2020,traditional_ml,,Prestimulus Alpha Oscillations and Response Time in Older Adults,SVM,HCvsMCI,,80.4,80.3,80.4,NA,77,NA,NA,2020,56,35,Classical ML
+10.3390/diagnostics14151619,AljalalM2024_c,traditional_ml,,,KNN,HCvsMCI,10-fold,100,NA,NA,NA,NA,NA,NA,2024,61,6,Classical ML
+10.1016/j.cmpb.2022.106841,PerezValeroE2022_b,traditional_ml,,"?relative power, Hjorth complexity, and spectral entropy from the clean epochs",MLP,HCvsMCIvsAD,LOSO,95,NA,NA,88,NA,NA,NA,2022,26,1,Deep Learning
+10.3389/fncom.2021.698386,YoussefN2021,traditional_ml,,Resting-state EEG (pre/post); Features: DWPLI + graph measures,RF,HCvsMCI,,87.2,88.2,NA,88.2,NA,88.2,NA,2021,94,8,Classical ML
+10.1016/j.clineuro.2020.106446,AmezquitaSanchezJP2021,traditional_ml,,fuzzy logic-based (FL) classification algorithm,FL,HCvsMCIvsAD,,86.9,91,87,NA,NA,NA,NA,2021,135,1,Classical ML
+10.1186/s44147-025-00674-0,LinJ2025,deep_learning,,"extracted images are utilized to retrain five CNNs: VGG-16, ResNet-18, Inception-v3, Inception-v1, and AlexNet",Ensemble CNN,HCvsMCIvsAD,5-fold,97.9,98.4,97.29,NA,NA,NA,NA,2025,187,1,Deep Learning
+10.1007/s42979-025-04418-y,JalloulB2025,deep_learning,,fuses EEG and heart rate variability (HRV) recorded during motor tasks,CNN-LSTM,HCvsMCI,,91.59,NA,NA,NA,NA,NA,NA,2025,24,1,Deep Learning
+10.3390/bioengineering12080814,LiuY2025,traditional_ml,,,Ensemble ML,HCvsMCI,,92,NA,NA,NA,NA,NA,NA,2025,40,1,Classical ML
+10.1016/j.bbe.2025.05.011,GutierrezDePabloV2025,traditional_ml,,Gradient Boosting + SHAP,Gradient Boosting,HCvsMCIvsAD,,72.63,NA,NA,NA,NA,NA,NA,2025,582,1,Classical ML
+10.1016/j.measen.2024.101403,OhalHS2024,traditional_ml,,"?Statistical, ?Frequency Domain? and ?Time Domain?.",SVM,HCvsMCI,,92,NA,NA,NA,NA,NA,NA,2024,27,35,Classical ML
+10.1002/alz.13411,DengJ2024,traditional_ml,,,LDA,HCvsMCI,LOO-CV,91.97,NA,NA,NA,NA,NA,NA,2024,137,4,Classical ML
+10.3390/app12115413,PirroneD2022,traditional_ml,,,DT,HCvsAD,,97,NA,NA,NA,NA,NA,NA,2022,105,8,Classical ML
+10.3390/app12115413,PirroneD2022,traditional_ml,,,DT,HCvsMCI,,95,NA,NA,NA,NA,NA,NA,2022,105,8,Classical ML
+10.3390/app12115413,PirroneD2022,traditional_ml,,,DT,MCIvsAD,,83,NA,NA,NA,NA,NA,NA,2022,105,8,Classical ML
+10.3390/app12115413,PirroneD2022,traditional_ml,,,DT,HCvsMCIvsAD,,75,NA,NA,NA,NA,NA,NA,2022,105,8,Classical ML
+10.1016/j.ijpsycho.2020.08.015,ChriskosP2021,deep_learning,,"source-level EEG features into RGB-like image structures, the authors trained Convolutional Neural Networks (CNNs)",CNN,HCvsMCI,,90.48,NA,NA,NA,NA,NA,NA,2021,107,17,Deep Learning
+10.1016/j.bspc.2020.102223,OltuB2021,traditional_ml,,"EEG sub-bands, afterward, PSD of each sub-band; interhemispheric coherence values",Bagged Trees,HCvsMCIvsAD,5-fold,96.5,96.21,97.96,NA,99,NA,NA,2021,35,1,Classical ML
+10.1016/j.artmed.2015.03.003,BuscemaM2015,traditional_ml,," unprocessed EEG (raw data), unsupervised ANN, PCA, Multi scale entropy (MSE)",KNN,HCvsMCI,,98.27,NA,NA,NA,NA,NA,NA,2015,272,6,Classical ML
+10.1016/j.artmed.2015.03.003,BuscemaM2015,traditional_ml,," unprocessed EEG (raw data), unsupervised ANN, PCA, Multi scale entropy (MSE)",Naïve Bayes,HCvsAD,,93.61,NA,NA,NA,NA,NA,NA,2015,272,2,Statistical
+10.1016/j.artmed.2015.03.003,BuscemaM2015,traditional_ml,," unprocessed EEG (raw data), unsupervised ANN, PCA, Multi scale entropy (MSE)",KNN,MCIvsAD,,98.05,NA,NA,NA,NA,NA,NA,2015,272,6,Classical ML
+10.1016/j.eswa.2025.126553,NirmalaDeviA2025,deep_learning,,"deep learning architecture, DCCN-SBiL (Dual Attention Assisted Compact Convolutional Network with Stacked Bi-LSTM)",Bi-LSTM,HCvsMCIvsAD,,97.25,NA,94.65,NA,NA,96.03,95.94,2025,35,5,Deep Learning
+10.18280/isi.300120,SarojaS2025,deep_learning,,hybrid deep-learning and feature-based time-domain features,CNN+RNN,HCvsMCI,,90.01,NA,NA,NA,NA,NA,NA,2025,61,1,Deep Learning
+10.1088/2631-8695/ae29cd,SadeghiM2025,deep_learning,,CWT-transformed EEG images and texture analysis,CNN feature extraction via transfer learning (VGG16),HCvsMCIvsAD,5-fold,93.4,NA,NA,NA,NA,NA,NA,2025,126,,Deep Learning
+10.1088/2631-8695/ae29cd,SadeghiM2025,deep_learning,,CWT-transformed EEG images and texture analysis,CNN feature extraction via transfer learning (VGG16),HCvsMCI,5-fold,92.05,90.91,92.9,91.55,NA,NA,NA,2025,61,,Deep Learning
+10.1016/j.neuroimage.2023.120054,KimMJ2023,deep_learning,,CAUEEG End-to-end Deep neural Network (CEEDNet),CAUEEG End-to-end Deep neural Network (CEEDNet),HCvsMCIvsAD,,90,NA,NA,NA,90,NA,NA,2023,1187,,Deep Learning
+10.1016/j.neunet.2019.12.006,IeracitanoC2020,traditional_ml,,multi-modal (CWT+BiS) ,MLP,MCIvsAD,,90.24,NA,NA,86.46,NA,87.14,85.71,2020,189,,Classical ML
+10.1016/j.neunet.2019.12.006,IeracitanoC2020,traditional_ml,,multi-modal (CWT+BiS) ,MLP,HCvsMCIvsAD,,89.22,NA,NA,80.87,NA,80.87,80.74,2020,189,,Classical ML
+10.1016/j.neunet.2019.12.006,IeracitanoC2020,traditional_ml,,multi-modal (CWT+BiS) ,MLP,HCvsMCI,,96.24,NA,NA,95.58,NA,95.31,95.86,2020,189,,Classical ML
+10.1016/j.clinph.2024.11.013,LiaoK2025,traditional_ml,,"wavelet transform in the delta, theta, alpha, and beta bands",SVM,HCvsMCI,,80.47,NA,NA,82,NA,NA,NA,2025,43,,Classical ML
+10.3389/fnagi.2022.943436,TangT2022,traditional_ml,,DSLRR,DSLRR,HCvsMCI,,93.42,94.74,92.11,95.43,NA,92.46,NA,2022,109,,Classical ML
+10.3389/fnagi.2022.943436,TangT2022,traditional_ml,,DSLRR,DSLRR,MCIvsAD,,95.61,94.74,96.49,95.43,NA,96.67,NA,2022,109,,Classical ML
+10.1177/15333175241309527,XavierA2024,traditional_ml,,,SVM,HCvsMCI,,80.8,NA,NA,NA,NA,NA,NA,2024,297,,Classical ML
+10.1016/j.neunet.2019.02.005,BiX2019,deep_learning,,,DCssCDBM,HCvsMCIvsAD,,95.04,NA,NA,NA,NA,NA,NA,2019,12,,Deep Learning
+10.3233/jad-140468,GallegoJutgE2015,statistical,,,,HCvsMCI,,83.33,81.82,84.21,NA,NA,NA,NA,2015,101,,Statistical
+10.1109/embc40787.2023.10340854,TrinhTT2023,traditional_ml,,,LDA,HCvsMCI,LOPO,82.5,82.5,82.5,NA,NA,NA,NA,2023,150,4,Classical ML
+10.1109/embc40787.2023.10340854,TrinhTT2023,traditional_ml,,,LDA,MCIvsAD,LOPO,71.25,72.5,70,NA,NA,NA,NA,2023,150,4,Classical ML
+10.1109/embc40787.2023.10340854,TrinhTT2023,traditional_ml,,,LDA,MCIvsAD,LOPO,71.25,72.5,70,NA,NA,NA,NA,2023,150,4,Classical ML
